@@ -1,0 +1,11 @@
+{
+  "plugins": [
+    "office-addins"
+  ],
+  "extends": [
+    "plugin:office-addins/recommended"
+  ],
+  "rules": {
+    "no-unused-vars": "warn"
+  }
+}
