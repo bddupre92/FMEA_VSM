@@ -1,15 +1,16 @@
 {
-  "name": "office-addin-taskpane",
-  "version": "0.0.1",
+  "name": "pharmfmea-vsm",
+  "version": "1.0.0.0",
+  "description": "Pharmaceutical FMEA and Value Stream Mapping add-in for Excel",
   "repository": {
     "type": "git",
-    "url": "https://github.com/OfficeDev/Office-Addin-TaskPane.git"
+    "url": "https://github.com/bddupre92/FMEA_VSM.git"
   },
   "license": "MIT",
   "config": {
     "app_to_debug": "excel",
     "app_type_to_debug": "desktop",
-    "dev_server_port": 3000
+    "dev_server_port": 3005
   },
   "scripts": {
     "build": "webpack --mode production",
@@ -28,6 +29,7 @@
   "dependencies": {
     "@fluentui/react-components": "^9.73.1",
     "core-js": "^3.36.0",
+    "jszip": "^3.10.1",
     "konva": "^10.2.0",
     "react": "^19.2.4",
     "react-dom": "^19.2.4",
@@ -40,6 +42,7 @@
     "@babel/preset-env": "^7.25.4",
     "@babel/preset-react": "^7.28.5",
     "@babel/preset-typescript": "^7.23.3",
+    "@types/jszip": "^3.4.0",
     "@types/office-js": "^1.0.377",
     "@types/office-runtime": "^1.0.35",
     "@types/react": "^19.2.14",

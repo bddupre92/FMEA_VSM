@@ -9,10 +9,19 @@ import "./styles/global.css";
 const rootElement = document.getElementById("root");
 const root = createRoot(rootElement!);
 
-Office.onReady(() => {
+function renderApp() {
   root.render(
     <FluentProvider theme={webLightTheme}>
       <App />
     </FluentProvider>
   );
+}
+
+// Office.onReady works inside Excel. For browser-only dev preview, fall back
+// to rendering immediately if Office.js doesn't initialize within 3 seconds.
+const fallbackTimer = setTimeout(renderApp, 3000);
+
+Office.onReady(() => {
+  clearTimeout(fallbackTimer);
+  renderApp();
 });

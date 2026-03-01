@@ -10,17 +10,22 @@
   <DefaultLocale>en-US</DefaultLocale>
   <DisplayName DefaultValue="PharmFMEA-VSM"/>
   <Description DefaultValue="Pharmaceutical FMEA and Value Stream Mapping add-in for Excel. Supports Drug Product, Drug Substance, Cell &amp; Gene Therapy, and enabling function workflows."/>
-  <IconUrl DefaultValue="https://localhost:3000/assets/icon-32.png"/>
-  <HighResolutionIconUrl DefaultValue="https://localhost:3000/assets/icon-64.png"/>
-  <SupportUrl DefaultValue="https://www.contoso.com/help"/>
+  <IconUrl DefaultValue="https://localhost:3005/assets/icon-32.png"/>
+  <HighResolutionIconUrl DefaultValue="https://localhost:3005/assets/icon-64.png"/>
+  <SupportUrl DefaultValue="https://localhost:3005/support.html"/>
   <AppDomains>
-    <AppDomain>https://www.contoso.com</AppDomain>
+    <AppDomain>https://localhost:3005</AppDomain>
   </AppDomains>
   <Hosts>
     <Host Name="Workbook"/>
   </Hosts>
+  <Requirements>
+    <Sets>
+      <Set Name="ExcelApi" MinVersion="1.7"/>
+    </Sets>
+  </Requirements>
   <DefaultSettings>
-    <SourceLocation DefaultValue="https://localhost:3000/taskpane.html"/>
+    <SourceLocation DefaultValue="https://localhost:3005/taskpane.html"/>
   </DefaultSettings>
   <Permissions>ReadWriteDocument</Permissions>
 
@@ -39,7 +44,6 @@
           <!-- Custom FMEA/VSM Ribbon Tab -->
           <ExtensionPoint xsi:type="PrimaryCommandSurface">
             <CustomTab id="PharmFmeaVsmTab">
-              <Label resid="Tab.Label"/>
 
               <!-- FMEA Group -->
               <Group id="FmeaGroup">
@@ -133,8 +137,25 @@
                     <SourceLocation resid="Taskpane.Url"/>
                   </Action>
                 </Control>
+                <Control xsi:type="Button" id="HelpButton">
+                  <Label resid="Help.Label"/>
+                  <Supertip>
+                    <Title resid="Help.Label"/>
+                    <Description resid="Help.Tooltip"/>
+                  </Supertip>
+                  <Icon>
+                    <bt:Image size="16" resid="Icon.16x16"/>
+                    <bt:Image size="32" resid="Icon.32x32"/>
+                    <bt:Image size="80" resid="Icon.80x80"/>
+                  </Icon>
+                  <Action xsi:type="ShowTaskpane">
+                    <TaskpaneId>HelpPane</TaskpaneId>
+                    <SourceLocation resid="Taskpane.Url"/>
+                  </Action>
+                </Control>
               </Group>
 
+              <Label resid="Tab.Label"/>
             </CustomTab>
           </ExtensionPoint>
         </DesktopFormFactor>
@@ -143,14 +164,14 @@
 
     <Resources>
       <bt:Images>
-        <bt:Image id="Icon.16x16" DefaultValue="https://localhost:3000/assets/icon-16.png"/>
-        <bt:Image id="Icon.32x32" DefaultValue="https://localhost:3000/assets/icon-32.png"/>
-        <bt:Image id="Icon.80x80" DefaultValue="https://localhost:3000/assets/icon-80.png"/>
+        <bt:Image id="Icon.16x16" DefaultValue="https://localhost:3005/assets/icon-16.png"/>
+        <bt:Image id="Icon.32x32" DefaultValue="https://localhost:3005/assets/icon-32.png"/>
+        <bt:Image id="Icon.80x80" DefaultValue="https://localhost:3005/assets/icon-80.png"/>
       </bt:Images>
       <bt:Urls>
-        <bt:Url id="GetStarted.LearnMoreUrl" DefaultValue="https://go.microsoft.com/fwlink/?LinkId=276812"/>
-        <bt:Url id="Commands.Url" DefaultValue="https://localhost:3000/commands.html"/>
-        <bt:Url id="Taskpane.Url" DefaultValue="https://localhost:3000/taskpane.html"/>
+        <bt:Url id="GetStarted.LearnMoreUrl" DefaultValue="https://localhost:3005/support.html"/>
+        <bt:Url id="Commands.Url" DefaultValue="https://localhost:3005/commands.html"/>
+        <bt:Url id="Taskpane.Url" DefaultValue="https://localhost:3005/taskpane.html"/>
       </bt:Urls>
       <bt:ShortStrings>
         <bt:String id="GetStarted.Title" DefaultValue="PharmFMEA-VSM is ready!"/>
@@ -162,6 +183,7 @@
         <bt:String id="NewVsm.Label" DefaultValue="New VSM"/>
         <bt:String id="Dashboard.Label" DefaultValue="Dashboard"/>
         <bt:String id="Settings.Label" DefaultValue="Settings"/>
+        <bt:String id="Help.Label" DefaultValue="Help"/>
       </bt:ShortStrings>
       <bt:LongStrings>
         <bt:String id="GetStarted.Description" DefaultValue="PharmFMEA-VSM add-in loaded. Go to the FMEA/VSM tab to create a new FMEA or Value Stream Map."/>
@@ -169,6 +191,7 @@
         <bt:String id="NewVsm.Tooltip" DefaultValue="Create a new Value Stream Map with interactive canvas and pharma-specific activity types"/>
         <bt:String id="Dashboard.Tooltip" DefaultValue="View combined FMEA and VSM metrics dashboard"/>
         <bt:String id="Settings.Tooltip" DefaultValue="Configure add-in settings and test Excel connectivity"/>
+        <bt:String id="Help.Tooltip" DefaultValue="View instructions, help, and deployment information for PharmFMEA-VSM"/>
       </bt:LongStrings>
     </Resources>
   </VersionOverrides>

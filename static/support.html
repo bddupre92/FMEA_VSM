@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PharmFMEA-VSM Support</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; color: #333; line-height: 1.6; }
+    h1 { color: #0078D4; }
+    h2 { color: #555; margin-top: 24px; }
+    a { color: #0078D4; }
+    .card { background: #f8f9fa; border: 1px solid #e0e0e0; border-radius: 8px; padding: 16px; margin: 12px 0; }
+    .faq dt { font-weight: 600; margin-top: 16px; }
+    .faq dd { margin-left: 0; margin-bottom: 8px; }
+  </style>
+</head>
+<body>
+  <h1>PharmFMEA-VSM Support</h1>
+  <p>PharmFMEA-VSM is an Excel add-in for pharmaceutical Failure Mode and Effects Analysis (FMEA) and Value Stream Mapping (VSM).</p>
+
+  <h2>Getting Started</h2>
+  <div class="card">
+    <p><strong>1.</strong> Install the add-in via Microsoft AppSource or sideload the manifest file.</p>
+    <p><strong>2.</strong> Open the task pane from the <em>FMEA / VSM</em> ribbon tab in Excel.</p>
+    <p><strong>3.</strong> Create a new FMEA or VSM project using the template wizard.</p>
+    <p><strong>4.</strong> Use Push/Pull to sync data between the task pane and Excel worksheets.</p>
+  </div>
+
+  <h2>Features</h2>
+  <ul>
+    <li><strong>FMEA Module:</strong> Severity, Occurrence, Detection ratings with auto-calculated RPN. AIAG-VDA compliant rating scales for pharmaceutical manufacturing.</li>
+    <li><strong>VSM Module:</strong> Interactive canvas with drag-and-drop pharma-specific process steps. Automated PCE, lead time, takt time, OEE, and cumulative yield calculations.</li>
+    <li><strong>Dashboard:</strong> Cross-module analytics combining FMEA risk data with VSM process metrics.</li>
+    <li><strong>Import Wizard:</strong> Summarize batch production data into VSM time variables.</li>
+    <li><strong>CGT Support:</strong> Cell &amp; Gene Therapy templates with VA/BVA/NVA activity classification.</li>
+    <li><strong>Undo/Redo:</strong> Full undo/redo support with keyboard shortcuts (Ctrl+Z / Ctrl+Y).</li>
+    <li><strong>Export:</strong> Export VSM canvas as PNG image for reports and presentations.</li>
+  </ul>
+
+  <h2>System Requirements</h2>
+  <ul>
+    <li>Microsoft Excel 2016 or later (Desktop or Web)</li>
+    <li>Excel API 1.7 or later</li>
+    <li>Internet connection required for initial add-in load</li>
+  </ul>
+
+  <h2>Frequently Asked Questions</h2>
+  <dl class="faq">
+    <dt>Where is my data stored?</dt>
+    <dd>All data stays in your Excel workbook and browser local storage. Nothing is sent to external servers. See our <a href="privacy.html">Privacy Policy</a>.</dd>
+
+    <dt>What does Push and Pull do?</dt>
+    <dd><strong>Push</strong> sends data from the task pane to Excel worksheets. <strong>Pull</strong> loads data from Excel worksheets back into the task pane. You control when sync happens.</dd>
+
+    <dt>Can I use this for regulated environments (GMP)?</dt>
+    <dd>PharmFMEA-VSM is a planning and analysis tool. While it follows AIAG-VDA FMEA and lean VSM methodology, users must validate outputs per their quality system requirements. See the <a href="eula.html">EULA</a> for the full regulatory disclaimer.</dd>
+
+    <dt>The add-in shows "Browser Preview Mode"</dt>
+    <dd>This means the add-in is running in a web browser without Excel. Push/Pull features require Excel. Open the add-in from within Excel to enable full functionality.</dd>
+
+    <dt>How do I reset the add-in?</dt>
+    <dd>Go to Settings &gt; Reset Local Data. This clears cached task pane data. Your Excel worksheet data is unaffected.</dd>
+  </dl>
+
+  <h2>Keyboard Shortcuts</h2>
+  <div class="card">
+    <p><strong>Ctrl+Z</strong> &mdash; Undo</p>
+    <p><strong>Ctrl+Y</strong> / <strong>Ctrl+Shift+Z</strong> &mdash; Redo</p>
+    <p><strong>Delete</strong> / <strong>Backspace</strong> &mdash; Delete selected shapes</p>
+    <p><strong>Ctrl+A</strong> &mdash; Select all shapes</p>
+    <p><strong>Escape</strong> &mdash; Deselect all / exit connection mode</p>
+  </div>
+
+  <h2>Contact</h2>
+  <p>For support inquiries: <a href="mailto:support@pharmfmeavsm.com">support@pharmfmeavsm.com</a></p>
+
+  <h2>Version</h2>
+  <p>Current version: 1.0.0</p>
+</body>
+</html>
